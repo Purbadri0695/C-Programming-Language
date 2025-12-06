@@ -1,0 +1,14 @@
+#include <stdio.h>
+int main()
+{
+    int n=0;
+    printf("Enter a number : ");
+    scanf("%d", &n);
+    int a = 4;
+    for (int i = 1; i <= n; i++)
+    {
+        printf("%d ", a);
+        a = a*2;
+    }
+    return 0;
+}
